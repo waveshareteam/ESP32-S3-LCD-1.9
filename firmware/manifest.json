@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "products": [
+    {
+      "id": "esp32-s3-lcd-1.9",
+      "model": "ESP32-S3-LCD-1.9",
+      "readme": {
+        "en": "firmware/README.md",
+        "zh": "firmware/README_ZH.md"
+      },
+      "files": [
+        "firmware/ESP32-S3-LCD-1.9_FactoryOnly_20250408.bin"
+      ]
+    },
+    {
+      "id": "esp32-s3-touch-lcd-1.9",
+      "model": "ESP32-S3-Touch-LCD-1.9",
+      "readme": {
+        "en": "firmware/README.md",
+        "zh": "firmware/README_ZH.md"
+      },
+      "files": [
+        "firmware/ESP32-S3-LCD-1.9_FactoryOnly_20250408.bin"
+      ]
+    }
+  ]
+}
