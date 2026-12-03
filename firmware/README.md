@@ -1,6 +1,6 @@
 # Factory firmware
 
-Flash the merged BIN at **0x0** on ESP32-S3-LCD-1.9 (ESP32-S3, 16MB Flash).
+ESP32-S3-LCD-1.9 and ESP32-S3-Touch-LCD-1.9 share the factory firmware below. Both models use the ESP32-S3 with 16 MB of flash. Flash the same merged BIN at **0x0** on either model.
 
 | Firmware | Date | Description | Offset |
 | --- | --- | --- | --- |
